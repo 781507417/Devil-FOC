@@ -1,0 +1,13 @@
+**/build/
+**/MDK-ARM/devil_foc_odrive/
+**/MDK-ARM/devil_foc_odrive_winusb/
+**/MDK-ARM/*.uvguix.*
+**/MDK-ARM/*.uvoptx
+**/MDK-ARM/*.lst
+**/MDK-ARM/JLinkLog.txt
+**/MDK-ARM/ExtDll.iex
+*.jdebug.user
+**/.build/
+**/__pycache__/
+*.py[cod]
+*.log

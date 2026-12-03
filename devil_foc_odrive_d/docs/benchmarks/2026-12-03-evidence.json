@@ -1,0 +1,235 @@
+{
+  "date": "2026-12-03",
+  "single": {
+    "cpu_hz": 168000000,
+    "pwm_hz": 20000,
+    "faults": [
+      {
+        "sample_cnt": 3279,
+        "elapsed_cycles": 8284,
+        "firmware": "1.10.13",
+        "stage": "before_pwm_write"
+      },
+      {
+        "elapsed_cycles": 5069,
+        "firmware": "experimental split start",
+        "stage": "isr_budget"
+      },
+      {
+        "sample_cnt": 3273,
+        "elapsed_cycles": 3956,
+        "firmware": "experimental split start and finite checks",
+        "stage": "before_pwm_write"
+      }
+    ],
+    "baseline": {
+      "max_steady_isr_cycles": 4716,
+      "max_isr_cycles": 8780,
+      "firmware": "1.10.1",
+      "position_runs": [
+        {
+          "delta": 0.1,
+          "summary": {
+            "samples": 115,
+            "movement": 0.07401454448699951,
+            "error": 0.025985455513000466,
+            "peak_iq": 0.5880435705184937,
+            "peak_phase": 1.1941237449645996,
+            "peak_speed": 0.583455502986908
+          }
+        },
+        {
+          "delta": -0.1,
+          "summary": {
+            "samples": 116,
+            "movement": -0.08901625871658325,
+            "error": 0.010983741283416726,
+            "peak_iq": 0.31698545813560486,
+            "peak_phase": 1.0329515933990479,
+            "peak_speed": 2.878615140914917
+          }
+        }
+      ]
+    }
+  },
+  "dual": {
+    "firmware": "1.10.13",
+    "pwm_hz": 10000,
+    "quiet_adc": [
+      {
+        "n": 800,
+        "p99_a": 0.25313488706176757,
+        "peak_a": 0.3337209550617676,
+        "std_a": 0.09673344420662043,
+        "corr_bc": 0.7729519358512965,
+        "max_isr": 2754,
+        "max_sample": 1037345
+      },
+      {
+        "n": 800,
+        "p99_a": 0.40899495314965817,
+        "peak_a": 0.7716322591496583,
+        "std_a": 0.11848293226483665,
+        "corr_bc": 0.8364517818037063,
+        "max_isr": 2754,
+        "max_sample": 1037348
+      }
+    ],
+    "replacement_m0_scans": [
+      {
+        "level": 2,
+        "state": 2,
+        "reason": 0,
+        "points": [
+          {
+            "hz": 1000,
+            "samples": 200,
+            "peak_tick": 24,
+            "voltage_cos": 0.0,
+            "voltage_sin": 0.0,
+            "current_cos": 1.5280814170837402,
+            "current_sin": -1.5127769708633423,
+            "phase_peak_a": 0.22479893267154694,
+            "peak_b_a": 0.11963716149330139,
+            "peak_c_a": 0.10516177117824554
+          },
+          {
+            "hz": 200,
+            "samples": 1000,
+            "peak_tick": 1079,
+            "voltage_cos": 0.0,
+            "voltage_sin": 0.0,
+            "current_cos": -2.1959729194641113,
+            "current_sin": -4.0878167152404785,
+            "phase_peak_a": 0.4198896288871765,
+            "peak_b_a": -0.2228536307811737,
+            "peak_c_a": -0.1970359832048416
+          },
+          {
+            "hz": 25,
+            "samples": 8000,
+            "peak_tick": 5028,
+            "voltage_cos": 0.0,
+            "voltage_sin": 0.0,
+            "current_cos": -2.8671441078186035,
+            "current_sin": -7.292648792266846,
+            "phase_peak_a": 0.3795965909957886,
+            "peak_b_a": -0.18256059288978577,
+            "peak_c_a": -0.1970359832048416
+          }
+        ]
+      },
+      {
+        "level": 0,
+        "state": 2,
+        "reason": 0,
+        "points": [
+          {
+            "hz": 1000,
+            "samples": 200,
+            "peak_tick": 214,
+            "voltage_cos": -6.150233268737793,
+            "voltage_sin": 4.466336250305176,
+            "current_cos": -24.165475845336914,
+            "current_sin": 3.9067234992980957,
+            "phase_peak_a": 0.46018263697624207,
+            "peak_b_a": -0.14226755499839783,
+            "peak_c_a": -0.31791508197784424,
+            "voltage_peak_v": 0.07600889997933089,
+            "current_peak_a": 0.24479230203001273,
+            "apparent_rs_ohm": 0.2771411692707547,
+            "apparent_ls_h": 2.228469338206094E-05
+          },
+          {
+            "hz": 200,
+            "samples": 1000,
+            "peak_tick": 618,
+            "voltage_cos": -7.476706027984619,
+            "voltage_sin": 39.22176742553711,
+            "current_cos": -60.83564758300781,
+            "current_sin": 173.02569580078125,
+            "phase_peak_a": 0.6817943453788757,
+            "peak_b_a": -0.2228536307811737,
+            "peak_c_a": -0.458940714597702,
+            "voltage_peak_v": 0.07985607486000863,
+            "current_peak_a": 0.36681803349447484,
+            "apparent_rs_ohm": 0.2152636044795406,
+            "apparent_ls_h": 2.584271618682449E-05
+          },
+          {
+            "hz": 25,
+            "samples": 8000,
+            "peak_tick": 2712,
+            "voltage_cos": -7.5480194091796875,
+            "voltage_sin": 319.830810546875,
+            "current_cos": -91.63619995117188,
+            "current_sin": 1484.2376708984375,
+            "phase_peak_a": 0.7284618616104126,
+            "peak_b_a": 0.15993019938468933,
+            "peak_c_a": 0.5685316920280457,
+            "voltage_peak_v": 0.07997996623064133,
+            "current_peak_a": 0.37176594256799445,
+            "apparent_rs_ohm": 0.21497942347329077,
+            "apparent_ls_h": 5.21218803038287E-05
+          }
+        ]
+      },
+      {
+        "level": 0,
+        "state": 2,
+        "reason": 0,
+        "points": [
+          {
+            "hz": 1000,
+            "samples": 200,
+            "peak_tick": 85,
+            "voltage_cos": -6.147691249847412,
+            "voltage_sin": 4.468378067016602,
+            "current_cos": -22.730348587036133,
+            "current_sin": 4.7486042976379395,
+            "phase_peak_a": 0.39974308013916016,
+            "peak_b_a": -0.10197452455759048,
+            "peak_c_a": -0.29776856303215027,
+            "voltage_peak_v": 0.07600033569218327,
+            "current_peak_a": 0.2322106779766428,
+            "apparent_rs_ohm": 0.2985021410494662,
+            "apparent_ls_h": 2.1362071449332768E-05
+          },
+          {
+            "hz": 200,
+            "samples": 1000,
+            "peak_tick": 761,
+            "voltage_cos": -7.486458778381348,
+            "voltage_sin": 39.218788146972656,
+            "current_cos": -60.194278717041016,
+            "current_sin": 173.62124633789062,
+            "phase_peak_a": 0.6213548183441162,
+            "peak_b_a": -0.18256059288978577,
+            "peak_c_a": -0.43879419565200806,
+            "voltage_peak_v": 0.07985387676894656,
+            "current_peak_a": 0.3675197320971342,
+            "apparent_rs_ohm": 0.21499419162663688,
+            "apparent_ls_h": 2.5002242173424145E-05
+          },
+          {
+            "hz": 25,
+            "samples": 8000,
+            "peak_tick": 5332,
+            "voltage_cos": -7.546458721160889,
+            "voltage_sin": 319.82489013671875,
+            "current_cos": -81.9300308227539,
+            "current_sin": 1476.3360595703125,
+            "phase_peak_a": 0.7019408941268921,
+            "peak_b_a": -0.18256059288978577,
+            "peak_c_a": -0.5193802714347839,
+            "voltage_peak_v": 0.07997847733538788,
+            "current_peak_a": 0.3696519216386389,
+            "apparent_rs_ohm": 0.2162518754592936,
+            "apparent_ls_h": 4.3859258673168356E-05
+          }
+        ]
+      }
+    ],
+    "replacement_m0_min_pwm_write_ticks": 4897
+  }
+}

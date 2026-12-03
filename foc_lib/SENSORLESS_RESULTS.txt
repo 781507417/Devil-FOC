@@ -1,0 +1,136 @@
+FOC host tests: 15 suites passed (including 27 algorithm triples, atomic configuration, startup seeding, trusted recalibration and bidirectional wrap).
+observer 0 dir 1 RMS 0.015021 speed 0.0009% valid 20000/20000 residual 0.00222
+observer 0 dir -1 RMS 0.015031 speed 0.0013% valid 20000/20000 residual 0.00222
+observer 1 dir 1 RMS 0.015002 speed 0.0002% valid 20000/20000 residual 0.00111
+observer 1 dir -1 RMS 0.015003 speed 0.0003% valid 20000/20000 residual 0.00111
+observer 0 dir 1 RMS 0.015000 speed 0.0009% valid 20000/20000 residual 0.05166
+observer 1 dir -1 RMS 0.015002 speed 0.0004% valid 20000/20000 residual 0.04997
+sensorless config validation passed
+plant variant0 algo0 dir-1 mode0 ctrl0/0 initial1.00 lock2.850 RMS0.01514 P950.01556 speed0.028% peakI0.611 peakV3.391 jump0.01581
+plant variant0 algo0 dir-1 mode2 ctrl0/0 initial1.00 lock2.850 RMS0.01052 P950.01053 speed0.000% peakI1.093 peakV2.917 jump0.01330
+plant variant0 algo0 dir-1 mode2 ctrl0/1 initial1.00 lock2.850 RMS0.01482 P950.02583 speed0.727% peakI0.995 peakV2.563 jump0.01162
+plant variant0 algo0 dir-1 mode2 ctrl0/2 initial1.00 lock2.850 RMS0.04550 P950.07599 speed3.094% peakI0.923 peakV2.493 jump0.01129
+plant variant0 algo0 dir-1 mode0 ctrl1/0 initial1.00 lock2.850 RMS0.01515 P950.01557 speed0.027% peakI0.606 peakV3.390 jump0.01581
+plant variant0 algo0 dir-1 mode2 ctrl1/0 initial1.00 lock2.850 RMS0.01052 P950.01053 speed0.000% peakI1.090 peakV2.936 jump0.01339
+plant variant0 algo0 dir-1 mode2 ctrl1/1 initial1.00 lock2.850 RMS0.02707 P950.04533 speed1.725% peakI1.011 peakV2.580 jump0.01170
+plant variant0 algo0 dir-1 mode2 ctrl1/2 initial1.00 lock2.850 RMS0.04655 P950.07840 speed3.164% peakI0.870 peakV2.500 jump0.01132
+plant variant0 algo0 dir-1 mode0 ctrl2/0 initial1.00 lock2.850 RMS0.00911 P950.00914 speed0.002% peakI0.589 peakV2.025 jump0.00912
+plant variant0 algo0 dir-1 mode2 ctrl2/0 initial1.00 lock2.850 RMS0.01052 P950.01054 speed0.000% peakI1.074 peakV2.869 jump0.01293
+plant variant0 algo0 dir-1 mode2 ctrl2/1 initial1.00 lock2.850 RMS0.01052 P950.01094 speed0.018% peakI0.910 peakV2.535 jump0.01138
+plant variant0 algo0 dir-1 mode2 ctrl2/2 initial1.00 lock2.850 RMS0.02772 P950.04851 speed1.870% peakI0.921 peakV2.435 jump0.01089
+plant variant0 algo0 dir+1 mode0 ctrl0/0 initial1.00 lock2.850 RMS0.01517 P950.01557 speed0.027% peakI0.612 peakV3.391 jump0.01581
+plant variant0 algo0 dir+1 mode2 ctrl0/0 initial1.00 lock2.850 RMS0.01052 P950.01054 speed0.000% peakI1.088 peakV2.920 jump0.01332
+plant variant0 algo0 dir+1 mode2 ctrl0/1 initial1.00 lock2.850 RMS0.01450 P950.02546 speed0.720% peakI0.972 peakV2.551 jump0.01156
+plant variant0 algo0 dir+1 mode2 ctrl0/2 initial1.00 lock2.850 RMS0.04529 P950.07583 speed3.090% peakI0.944 peakV2.547 jump0.01154
+plant variant0 algo0 dir+1 mode0 ctrl1/0 initial1.00 lock2.850 RMS0.01518 P950.01558 speed0.026% peakI0.607 peakV3.390 jump0.01582
+plant variant0 algo0 dir+1 mode2 ctrl1/0 initial1.00 lock2.850 RMS0.01052 P950.01054 speed0.000% peakI1.105 peakV2.933 jump0.01338
+plant variant0 algo0 dir+1 mode2 ctrl1/1 initial1.00 lock2.850 RMS0.02709 P950.04533 speed1.737% peakI0.977 peakV2.579 jump0.01169
+plant variant0 algo0 dir+1 mode2 ctrl1/2 initial1.00 lock2.850 RMS0.04697 P950.07838 speed3.197% peakI0.962 peakV2.520 jump0.01141
+plant variant0 algo0 dir+1 mode0 ctrl2/0 initial1.00 lock2.850 RMS0.00912 P950.00914 speed0.002% peakI0.597 peakV2.023 jump0.00912
+plant variant0 algo0 dir+1 mode2 ctrl2/0 initial1.00 lock2.850 RMS0.01052 P950.01054 speed0.000% peakI1.079 peakV2.866 jump0.01293
+plant variant0 algo0 dir+1 mode2 ctrl2/1 initial1.00 lock2.850 RMS0.01052 P950.01097 speed0.018% peakI0.917 peakV2.535 jump0.01138
+plant variant0 algo0 dir+1 mode2 ctrl2/2 initial1.00 lock2.850 RMS0.02804 P950.04858 speed1.886% peakI0.947 peakV2.454 jump0.01098
+plant variant0 algo1 dir-1 mode0 ctrl0/0 initial1.00 lock2.850 RMS0.01517 P950.01557 speed0.028% peakI0.611 peakV3.391 jump0.01581
+plant variant0 algo1 dir-1 mode2 ctrl0/0 initial1.00 lock2.850 RMS0.01053 P950.01054 speed0.000% peakI1.092 peakV2.915 jump0.01328
+plant variant0 algo1 dir-1 mode2 ctrl0/1 initial1.00 lock2.850 RMS0.01056 P950.01214 speed0.072% peakI0.984 peakV2.560 jump0.01160
+plant variant0 algo1 dir-1 mode2 ctrl0/2 initial1.00 lock2.850 RMS0.04320 P950.07190 speed3.039% peakI0.920 peakV2.492 jump0.01127
+plant variant0 algo1 dir-1 mode0 ctrl1/0 initial1.00 lock2.850 RMS0.01518 P950.01558 speed0.027% peakI0.606 peakV3.389 jump0.01581
+plant variant0 algo1 dir-1 mode2 ctrl1/0 initial1.00 lock2.850 RMS0.01052 P950.01054 speed0.000% peakI1.089 peakV2.933 jump0.01337
+plant variant0 algo1 dir-1 mode2 ctrl1/1 initial1.00 lock2.850 RMS0.02365 P950.04020 speed1.571% peakI0.998 peakV2.575 jump0.01167
+plant variant0 algo1 dir-1 mode2 ctrl1/2 initial1.00 lock2.850 RMS0.04409 P950.07443 speed3.141% peakI0.898 peakV2.497 jump0.01130
+plant variant0 algo1 dir-1 mode0 ctrl2/0 initial1.00 lock2.850 RMS0.00912 P950.00915 speed0.002% peakI0.589 peakV2.025 jump0.00912
+plant variant0 algo1 dir-1 mode2 ctrl2/0 initial1.00 lock2.850 RMS0.01052 P950.01054 speed0.000% peakI1.074 peakV2.862 jump0.01292
+plant variant0 algo1 dir-1 mode2 ctrl2/1 initial1.00 lock2.850 RMS0.01052 P950.01060 speed0.003% peakI0.909 peakV2.535 jump0.01137
+plant variant0 algo1 dir-1 mode2 ctrl2/2 initial1.00 lock2.850 RMS0.02549 P950.04501 speed1.782% peakI0.932 peakV2.434 jump0.01088
+plant variant0 algo1 dir+1 mode0 ctrl0/0 initial1.00 lock2.850 RMS0.01519 P950.01558 speed0.027% peakI0.612 peakV3.391 jump0.01581
+plant variant0 algo1 dir+1 mode2 ctrl0/0 initial1.00 lock2.850 RMS0.01053 P950.01054 speed0.000% peakI1.086 peakV2.918 jump0.01330
+plant variant0 algo1 dir+1 mode2 ctrl0/1 initial1.00 lock2.850 RMS0.01054 P950.01211 speed0.072% peakI0.982 peakV2.548 jump0.01154
+plant variant0 algo1 dir+1 mode2 ctrl0/2 initial1.00 lock2.850 RMS0.04240 P950.07154 speed3.016% peakI0.953 peakV2.550 jump0.01155
+plant variant0 algo1 dir+1 mode0 ctrl1/0 initial1.00 lock2.850 RMS0.01521 P950.01559 speed0.026% peakI0.607 peakV3.390 jump0.01582
+plant variant0 algo1 dir+1 mode2 ctrl1/0 initial1.00 lock2.850 RMS0.01052 P950.01054 speed0.000% peakI1.104 peakV2.930 jump0.01336
+plant variant0 algo1 dir+1 mode2 ctrl1/1 initial1.00 lock2.850 RMS0.02372 P950.04021 speed1.567% peakI0.978 peakV2.570 jump0.01165
+plant variant0 algo1 dir+1 mode2 ctrl1/2 initial1.00 lock2.850 RMS0.04417 P950.07420 speed3.144% peakI0.961 peakV2.520 jump0.01141
+plant variant0 algo1 dir+1 mode0 ctrl2/0 initial1.00 lock2.850 RMS0.00912 P950.00915 speed0.002% peakI0.597 peakV2.023 jump0.00911
+plant variant0 algo1 dir+1 mode2 ctrl2/0 initial1.00 lock2.850 RMS0.01053 P950.01055 speed0.000% peakI1.079 peakV2.862 jump0.01292
+plant variant0 algo1 dir+1 mode2 ctrl2/1 initial1.00 lock2.850 RMS0.01052 P950.01059 speed0.003% peakI0.912 peakV2.533 jump0.01137
+plant variant0 algo1 dir+1 mode2 ctrl2/2 initial1.00 lock2.850 RMS0.02539 P950.04514 speed1.804% peakI0.844 peakV2.414 jump0.01080
+plant variant9 algo0 dir-1 safe refusal reason5 t7.9927 false_lock0
+plant variant1 algo0 dir-1 mode2 ctrl0/0 initial0.00 lock2.850 RMS0.00500 P950.00502 speed0.000% peakI1.083 peakV2.922 jump0.01332
+plant variant2 algo0 dir-1 mode2 ctrl0/0 initial1.00 lock2.850 RMS0.01060 P950.01121 speed0.019% peakI1.092 peakV2.952 jump0.01335
+plant variant3 algo0 dir-1 mode2 ctrl0/0 initial1.00 lock2.850 RMS0.01052 P950.01054 speed0.000% peakI1.093 peakV2.917 jump0.01330
+plant variant4 algo0 dir-1 safe refusal reason7 t4.0201 false_lock0
+plant variant6 algo0 dir-1 mode2 ctrl0/0 initial1.00 lock2.850 RMS0.01110 P950.01309 speed0.063% peakI1.088 peakV2.992 jump0.01342
+plant variant7 algo0 dir-1 safe refusal reason5 t7.9927 false_lock0
+plant variant8 algo0 dir-1 mode2 ctrl0/0 initial2.30 lock3.014 RMS0.01052 P950.01053 speed0.000% peakI0.989 peakV2.841 jump0.01330
+plant variant30 algo0 dir-1 mode0 ctrl0/0 initial1.00 lock2.850 RMS0.01514 P950.01556 speed0.028% peakI0.611 peakV3.391 jump0.01581
+plant variant31 algo0 dir-1 safe refusal reason5 t7.9927 false_lock0
+plant algo0 dir-1 STOP phase2 no continuation
+plant algo0 dir-1 STOP phase3 no continuation
+plant algo0 dir-1 STOP phase4 no continuation
+plant algo0 dir-1 STOP phase5 no continuation
+plant algo0 dir-1 STOP phase6 no continuation
+plant algo0 dir-1 hard fault phase2 one accepted sample
+plant algo0 dir-1 hard fault phase3 one accepted sample
+plant algo0 dir-1 hard fault phase4 one accepted sample
+plant algo0 dir-1 hard fault phase5 one accepted sample
+plant algo0 dir-1 hard fault phase6 one accepted sample
+plant variant9 algo0 dir+1 mode2 ctrl0/0 initial-2.30 lock3.193 RMS0.01052 P950.01053 speed0.000% peakI1.100 peakV2.917 jump0.01330
+plant variant1 algo0 dir+1 mode2 ctrl0/0 initial0.00 lock2.850 RMS0.00500 P950.00502 speed0.000% peakI1.083 peakV2.922 jump0.01332
+plant variant2 algo0 dir+1 mode2 ctrl0/0 initial1.00 lock2.850 RMS0.01057 P950.01123 speed0.019% peakI1.090 peakV2.954 jump0.01336
+plant variant3 algo0 dir+1 mode2 ctrl0/0 initial1.00 lock2.850 RMS0.01052 P950.01054 speed0.000% peakI1.088 peakV2.920 jump0.01332
+plant variant4 algo0 dir1 safe refusal reason7 t4.0201 false_lock0
+plant variant6 algo0 dir+1 mode2 ctrl0/0 initial1.00 lock2.850 RMS0.01110 P950.01310 speed0.063% peakI1.089 peakV2.987 jump0.01340
+plant variant7 algo0 dir1 safe refusal reason5 t7.9927 false_lock0
+plant variant8 algo0 dir1 safe refusal reason5 t7.9927 false_lock0
+plant variant30 algo0 dir+1 mode0 ctrl0/0 initial1.00 lock2.850 RMS0.01517 P950.01557 speed0.027% peakI0.612 peakV3.391 jump0.01581
+plant variant31 algo0 dir1 safe refusal reason5 t7.9927 false_lock0
+plant algo0 dir1 STOP phase2 no continuation
+plant algo0 dir1 STOP phase3 no continuation
+plant algo0 dir1 STOP phase4 no continuation
+plant algo0 dir1 STOP phase5 no continuation
+plant algo0 dir1 STOP phase6 no continuation
+plant algo0 dir1 hard fault phase2 one accepted sample
+plant algo0 dir1 hard fault phase3 one accepted sample
+plant algo0 dir1 hard fault phase4 one accepted sample
+plant algo0 dir1 hard fault phase5 one accepted sample
+plant algo0 dir1 hard fault phase6 one accepted sample
+plant variant9 algo1 dir-1 safe refusal reason5 t7.9927 false_lock0
+plant variant1 algo1 dir-1 mode2 ctrl0/0 initial0.00 lock2.850 RMS0.01343 P950.01345 speed0.000% peakI1.084 peakV2.920 jump0.01331
+plant variant2 algo1 dir-1 mode2 ctrl0/0 initial1.00 lock2.850 RMS0.01123 P950.01561 speed0.109% peakI1.088 peakV2.963 jump0.01335
+plant variant3 algo1 dir-1 mode2 ctrl0/0 initial1.00 lock2.850 RMS0.01052 P950.01054 speed0.000% peakI1.092 peakV2.915 jump0.01328
+plant variant4 algo1 dir-1 safe refusal reason7 t4.0212 false_lock0
+plant variant6 algo1 dir-1 mode2 ctrl0/0 initial1.00 lock2.850 RMS0.01729 P950.01773 speed0.009% peakI1.090 peakV2.989 jump0.01332
+plant variant7 algo1 dir-1 safe refusal reason5 t7.9927 false_lock0
+plant variant8 algo1 dir-1 mode2 ctrl0/0 initial2.30 lock3.013 RMS0.01052 P950.01055 speed0.001% peakI0.995 peakV2.839 jump0.01329
+plant variant30 algo1 dir-1 mode0 ctrl0/0 initial1.00 lock2.850 RMS0.01517 P950.01557 speed0.028% peakI0.611 peakV3.391 jump0.01581
+plant variant31 algo1 dir-1 safe refusal reason5 t7.9927 false_lock0
+plant algo1 dir-1 STOP phase2 no continuation
+plant algo1 dir-1 STOP phase3 no continuation
+plant algo1 dir-1 STOP phase4 no continuation
+plant algo1 dir-1 STOP phase5 no continuation
+plant algo1 dir-1 STOP phase6 no continuation
+plant algo1 dir-1 hard fault phase2 one accepted sample
+plant algo1 dir-1 hard fault phase3 one accepted sample
+plant algo1 dir-1 hard fault phase4 one accepted sample
+plant algo1 dir-1 hard fault phase5 one accepted sample
+plant algo1 dir-1 hard fault phase6 one accepted sample
+plant variant9 algo1 dir+1 mode2 ctrl0/0 initial-2.30 lock3.193 RMS0.01053 P950.01054 speed0.000% peakI1.096 peakV2.915 jump0.01328
+plant variant1 algo1 dir+1 mode2 ctrl0/0 initial0.00 lock2.850 RMS0.01343 P950.01345 speed0.000% peakI1.084 peakV2.920 jump0.01331
+plant variant2 algo1 dir+1 mode2 ctrl0/0 initial1.00 lock2.850 RMS0.01112 P950.01558 speed0.109% peakI1.077 peakV2.938 jump0.01332
+plant variant3 algo1 dir+1 mode2 ctrl0/0 initial1.00 lock2.850 RMS0.01052 P950.01054 speed0.000% peakI1.086 peakV2.918 jump0.01330
+plant variant4 algo1 dir1 safe refusal reason7 t4.0212 false_lock0
+plant variant6 algo1 dir+1 mode2 ctrl0/0 initial1.00 lock2.850 RMS0.01730 P950.01774 speed0.009% peakI1.096 peakV2.991 jump0.01333
+plant variant7 algo1 dir1 safe refusal reason5 t7.9927 false_lock0
+plant variant8 algo1 dir1 safe refusal reason5 t7.9927 false_lock0
+plant variant30 algo1 dir+1 mode0 ctrl0/0 initial1.00 lock2.850 RMS0.01519 P950.01558 speed0.027% peakI0.612 peakV3.391 jump0.01581
+plant variant31 algo1 dir1 safe refusal reason5 t7.9927 false_lock0
+plant algo1 dir1 STOP phase2 no continuation
+plant algo1 dir1 STOP phase3 no continuation
+plant algo1 dir1 STOP phase4 no continuation
+plant algo1 dir1 STOP phase5 no continuation
+plant algo1 dir1 STOP phase6 no continuation
+plant algo1 dir1 hard fault phase2 one accepted sample
+plant algo1 dir1 hard fault phase3 one accepted sample
+plant algo1 dir1 hard fault phase4 one accepted sample
+plant algo1 dir1 hard fault phase5 one accepted sample
+plant algo1 dir1 hard fault phase6 one accepted sample

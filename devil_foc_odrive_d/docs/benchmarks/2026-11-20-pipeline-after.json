@@ -1,0 +1,61 @@
+{
+  "root": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool",
+  "kind": "offline CPU only",
+  "frames": 20000,
+  "runs": [
+    {
+      "parse_s": 0.137577000001329,
+      "frames_per_s": 145373.1364967022,
+      "scope_ingest_s": 0.08524169999873266,
+      "scope_render_analysis_15_s": 0.18762179999612272,
+      "hidden_15_s": 7.899994670879096e-06,
+      "capture_enqueue_s": 0.06540129999484634,
+      "csv_write_s": 0.0931817000018782
+    },
+    {
+      "parse_s": 0.12409689999913098,
+      "frames_per_s": 161164.38041675542,
+      "scope_ingest_s": 0.07327300000179093,
+      "scope_render_analysis_15_s": 0.17046299999492476,
+      "hidden_15_s": 6.400005077011883e-06,
+      "capture_enqueue_s": 0.053387499996460974,
+      "csv_write_s": 0.09464130000560544
+    },
+    {
+      "parse_s": 0.1240609999949811,
+      "frames_per_s": 161211.0171674346,
+      "scope_ingest_s": 0.07335549999697832,
+      "scope_render_analysis_15_s": 0.1692929999990156,
+      "hidden_15_s": 6.70000008540228e-06,
+      "capture_enqueue_s": 0.05359179999504704,
+      "csv_write_s": 0.09258460000273772
+    },
+    {
+      "parse_s": 0.12752130000444595,
+      "frames_per_s": 156836.54416401582,
+      "scope_ingest_s": 0.07215980000182753,
+      "scope_render_analysis_15_s": 0.17807959999481682,
+      "hidden_15_s": 6.599999323952943e-06,
+      "capture_enqueue_s": 0.05622399999992922,
+      "csv_write_s": 0.09705160000157775
+    },
+    {
+      "parse_s": 0.12633220000134315,
+      "frames_per_s": 158312.765864818,
+      "scope_ingest_s": 0.07430960000056075,
+      "scope_render_analysis_15_s": 0.17562039999756962,
+      "hidden_15_s": 6.499998562503606e-06,
+      "capture_enqueue_s": 0.05302789999404922,
+      "csv_write_s": 0.09267019999970216
+    }
+  ],
+  "medians": {
+    "parse_s": 0.12633220000134315,
+    "frames_per_s": 158312.765864818,
+    "scope_ingest_s": 0.07335549999697832,
+    "scope_render_analysis_15_s": 0.17562039999756962,
+    "hidden_15_s": 6.599999323952943e-06,
+    "capture_enqueue_s": 0.05359179999504704,
+    "csv_write_s": 0.0931817000018782
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "root": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\.twin_usb_baseline_20261120\\host",
+  "kind": "offline correctness/stress; fake gated stream",
+  "evidence": {
+    "raw_sha256": "c799c734c132d07326f7cdd808e29ecdaaee42fbbe575e967c3395d58793196a",
+    "scope_values_gaps_sha256": "5499f7ccc9272a4d124b2cd2a0c17e9cc6f78f35e3ad916a25ddb9ba6d5ba257",
+    "roi_stats_sha256": "53f8dce6fc93e9fe3ec8c386515c0c58d593fdb534a5d8cff502b2401d245a83",
+    "replies_sha256": "7fb1a7f4b1e978d357ed8ad318a868619e9a2f5035d2452e3c946653504ec6fe",
+    "masks": [
+      0,
+      1,
+      33816576,
+      67108863,
+      524420,
+      262143
+    ],
+    "samples": 6001,
+    "nan_values": 2200,
+    "replies_while_writer_blocked": 352,
+    "display_retained": 97,
+    "display_dropped": 5904,
+    "recording_accepted": 24,
+    "recording_written": 24,
+    "recording_dropped": 5977
+  },
+  "feed_observed_s": 0.11490300000150455,
+  "bounds_s": {
+    "feed_join": 3,
+    "writer_watchdog": 10,
+    "writer_cleanup": 2
+  },
+  "assertions_passed": true
+}

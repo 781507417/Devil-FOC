@@ -1,0 +1,36 @@
+{
+  "profile_version": 1,
+  "created_at": "2026-11-23",
+  "firmware": "1.9.1",
+  "motors": 1,
+  "validation": "offline candidate only; neither identified motor nor hardware-qualified gains",
+  "model_report_sha256": "c8b6fc2ce94d04f4ebff708343f7d11f7715ae5ef809e65189f219fd864d6d1e",
+  "prerequisites": {
+    "current_period_s": 5e-05,
+    "speed_divider": 20,
+    "current_filter_alpha": 0.2,
+    "speed_filter_alpha": 0.2
+  },
+  "note": "仅增益，不切算法、不启动、不保存Flash。先停止并逐项回读；模型假设不等于电机辨识。SMC Kp与PID共用，切回PID前恢复参考增益。",
+  "name": "离线实验候选 current_smc",
+  "entries": [
+    {
+      "id": "0x0101",
+      "name": "电流环 Kp",
+      "unit": "V/A",
+      "value": 0.5
+    },
+    {
+      "id": "0x0122",
+      "name": "电流环 k_switch",
+      "unit": "V",
+      "value": 0.02
+    },
+    {
+      "id": "0x0125",
+      "name": "电流环 phi",
+      "unit": "A",
+      "value": 0.3
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+.conda/
+.venv/
+build/
+dist/
+__pycache__/
+offline_verification_*.json

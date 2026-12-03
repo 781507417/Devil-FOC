@@ -1,0 +1,1022 @@
+[
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\MDK-ARM\\devil_foc_odrive_winusb\\devil_foc_odrive_winusb.hex",
+    "bytes": 269925,
+    "sha256": "5822BE6EED8272D4CD00D7A8E3AC50CA5D6E82F9F2F796197F184CA48491697F"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\MDK-ARM\\devil_foc_odrive.uvprojx",
+    "bytes": 133675,
+    "sha256": "4C5A3FDF24249B0092757820B3DB0EB9963F996C71D43384D4093CFF349796B8"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\MDK-ARM\\devil_foc_odrive\\devil_foc_odrive.hex",
+    "bytes": 272474,
+    "sha256": "AC0B38FE3B2934796B1A8F99CC39F2027D1A2B7FDE004248AADEB9197963B1C0"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\Middlewares\\ST\\STM32_USB_Device_Library\\Core\\Src\\usbd_ctlreq.c",
+    "bytes": 26426,
+    "sha256": "581F3138CF5FF485A9B714B50DD990029E42911EDFAD4B936580FB3AC5DCF7E5"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\apply_known_config.py",
+    "bytes": 2489,
+    "sha256": "CFA22E8B47A5B19B5E2E37379D9DEBE64007F0F156073B82F1C9F3E5AD2D7484"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\benchmark_link.py",
+    "bytes": 5175,
+    "sha256": "1AD5B8FBBBA28BB3430A1228339D8B68CF4FCE3958244BE338BE2B532BC07B4A"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\benchmark_pipeline_stress.py",
+    "bytes": 10128,
+    "sha256": "D4194ECA85BC36A3C984D17318025C78E5CAB3CC6CCFF50FE66E9FDEDF77B028"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\benchmark_pipeline.py",
+    "bytes": 3272,
+    "sha256": "90D9255221FA5C3A787F04E99E7E737677BCBB6BF8BD2C2C72DF6A9587CADE5F"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\capture_tab.py",
+    "bytes": 5300,
+    "sha256": "3E7A247655A99E4497415151042DF16B808143CE44BD78F50E8E5CD136F43A52"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\capture.py",
+    "bytes": 9862,
+    "sha256": "019C3E878CE5BD54228D6559EF70D8B03BEABF6539530C4AEFF913DAFB00CA3D"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\comm_tab.py",
+    "bytes": 12966,
+    "sha256": "2D557D70276FC90C9F35D9AB698E976363B18C163FEC707B5184FEADF8B7D4F5"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\command_tracker.py",
+    "bytes": 11765,
+    "sha256": "8A09AC5C68A47DA7FEAA85C19FFD56B0960ADE6DD540785E92E0B79653EBAA33"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\console_tab.py",
+    "bytes": 7477,
+    "sha256": "0D5EC4FEBB65487736958475AE596AA3B03644631D96CBA9DF4CA74370DD8325"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\control_tab.py",
+    "bytes": 20248,
+    "sha256": "D5DF1BE097F85F833809876A7AA96FA5244BC2A83872D9B7DF8C2135515C842B"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\demo_screenshot.py",
+    "bytes": 7592,
+    "sha256": "6C73BF246F0071D9430AD1DAF6AA61BAE398F1D6EFE2668296E5817D9068F3E7"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\devil_cli.py",
+    "bytes": 39409,
+    "sha256": "6ABADF939A346E10110250B331D6305872EF737D85D012D0B910D79B79DBB073"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\diag_tab.py",
+    "bytes": 13074,
+    "sha256": "D11E3A228BDD91D73D12897C7C5397D6A8170A738CAB2A14267E9AC3BCF2EB4E"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\diagnostics.py",
+    "bytes": 2638,
+    "sha256": "A21DE681E058F4D7E83EAF27B4A295662BE0C43916A45953468682534FDA0B69"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\HOST_VERIFICATION.md",
+    "bytes": 7124,
+    "sha256": "329DC773F7F8F62E74F9488D0174115693E8EED8172AB09594F616095A100D22"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\impedance_client.py",
+    "bytes": 8593,
+    "sha256": "FD1A46ED9630D762F3990BD05B3DBF946E7FF99FD91065FDA37DE4E8D776A02C"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\impedance_codec.py",
+    "bytes": 6609,
+    "sha256": "737DF34231E5FF2F544EEA3E35880133A2F3695EE4104217EEB225F69833640F"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\impedance_panel.py",
+    "bytes": 6200,
+    "sha256": "57751F6D2B4DE7F439AC3DE2F700D8D41EF07C02FEA40F916CEB81857E342150"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\impedance_sync.py",
+    "bytes": 2953,
+    "sha256": "F922B984B42C8F2C20DF7348557E04DB6BD6EA93ABD0068ABCF7AE45001BF118"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\IMPEDANCE_VERIFICATION.md",
+    "bytes": 3473,
+    "sha256": "C17C9AD750879585D649B873A9DFDFD801FEC4643F01043A9A18C4A0DB1810BE"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\job_client.py",
+    "bytes": 14968,
+    "sha256": "718E32D35CD42B5F3383B5EFC78E3AD04A4AA98729DA272F104711F05927B568"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\job_state.py",
+    "bytes": 2051,
+    "sha256": "8FBD62C23FC52827C670417182F10D4FC96C04BCFB323DE21B3B1E617DFA4C16"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\JOBS_HOST_VERIFICATION.md",
+    "bytes": 2361,
+    "sha256": "F60250F4DEC244D9D113DC2B5A6206CADB308B42CA2659E84FB953B360F9CDBC"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\jobs_tab.py",
+    "bytes": 14493,
+    "sha256": "16FA7F1259FCF15C48F8F2EFD600E9CA5DCBC4F365E80C203D9FF9467578DA35"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\main.py",
+    "bytes": 34599,
+    "sha256": "B5E4F0667A904AEF560EB3194536544D6B9C91DF41B941671A01442400965C4C"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\motor_profile.py",
+    "bytes": 5946,
+    "sha256": "4DCF38B0DA23218157584B59611F5F151A42BDEC0CEA68E3BE70455AD5801E9F"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\motor_replay.py",
+    "bytes": 7164,
+    "sha256": "BE31363D805B86475C10B690CDA4F98C1E723ADC5344A62300FB61DB8CD21CC6"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\motor_view_model.py",
+    "bytes": 9828,
+    "sha256": "CC6BE1BE4B551E1947EB8BCD4ECD083D0FF712F1A54DF3513AFC5EF2A9EA61BB"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\motor_view_tab.py",
+    "bytes": 24745,
+    "sha256": "0F54AD27BEE16CE5C53720BF32177CEF14AAB22201975D0E9297ED49A250E0FD"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\param_tab.py",
+    "bytes": 13102,
+    "sha256": "C85B785812AE43871681391C475CE5C01F8548AF12DAC99CD767EE7F4A9C57D6"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\param_transactions.py",
+    "bytes": 4117,
+    "sha256": "AF9F6ABAA7937614B1C567068449F5C4B30A2D07BE4496697076C682C8EA6675"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\preview_impedance.py",
+    "bytes": 3777,
+    "sha256": "0635E0E552B66A98CF5DD67346D8A82B722AFDB3E9385420ACD47B4AC91BAEE0"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\preview_jobs.py",
+    "bytes": 2881,
+    "sha256": "F06111F2192A03418E214E2477ED7A3F0D05D775E764B6F82AA3C26C59CB2AFE"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\preview_motor_view.py",
+    "bytes": 3023,
+    "sha256": "5D2FD8260B80A4EA5C95A04C335F4FCEED543EA653597473662F58B4FAB2AAE6"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\preview_runtime_tuning.py",
+    "bytes": 3152,
+    "sha256": "A500BE85DE7D401CC254AFD70FC779D7D071CEB4E4B455784DBE0ECA9110CCA9"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\preview_scope.py",
+    "bytes": 2738,
+    "sha256": "E6219BACC91085667A2A6231CB9E227FA1ED6EBE482C16A6F5BF5933492B62E6"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\preview_sensorless.py",
+    "bytes": 2718,
+    "sha256": "764E79681E5916F217F9B2B7A1B9F454CC09CFE0EB8931B74E3FA719515D13DA"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\preview_twin_integration.py",
+    "bytes": 1736,
+    "sha256": "37DA49367453FA2C7C84C2C0A6F77622F0A79553C3BA5544A601C0EA7C90CEDE"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\protocol_spec.py",
+    "bytes": 21409,
+    "sha256": "0DAC1BDB2057CC7CF87EBB9BA730448CA9485CEBB56A5D10D5FCF12A0A923A7D"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\protocol.py",
+    "bytes": 21493,
+    "sha256": "DE97D5068EA901D8F57AC18C68B7D89D3ECD1673D373CB0827131A3D7A161D56"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\README.md",
+    "bytes": 25385,
+    "sha256": "B564D3550B27956F42659420D01060185F13D42C20F519172B34E61C39B89BEC"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\run_offline_tests.py",
+    "bytes": 2668,
+    "sha256": "EBF3080EFB2FCB922DA287A7769C8BCC3A3F90E62F13B309057E97159516761F"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\RUNTIME_TUNING_VERIFICATION.md",
+    "bytes": 3895,
+    "sha256": "42533A3929BFCFD442D8192D7D6C18816B53FC3E7AB0E23F76D5BE2681F87841"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\scope_analysis.py",
+    "bytes": 4245,
+    "sha256": "0A80FD97C6A3A4E2B0710CE6A6479D90779C62CB1C41333E6B997406060AB73D"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\scope_tab.py",
+    "bytes": 31120,
+    "sha256": "FB27516C5FF98E139C3F5222163F316305D57DF524D1272F9F00C016D9B868ED"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\scope_view.py",
+    "bytes": 10767,
+    "sha256": "6C5FD34BBA9BEB0402D3A4E1E820B94D1983649A3647E563301BD59A57D47977"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\sensorless_client.py",
+    "bytes": 16022,
+    "sha256": "BDFAAC841C62DA057E260144693F82120E9BB02D438A762E9A6A24B506933CCF"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\sensorless_codec.py",
+    "bytes": 9375,
+    "sha256": "252009329BDFAD8E55A136EB001E165F370EC7EB62FBB059DBEE7B5CAD253DEF"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\sensorless_demo.py",
+    "bytes": 4123,
+    "sha256": "B5E72CB394EEEA0F7EA80EC6FEED375F2ADDF497CEE65033387E728D9805C64B"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\SENSORLESS_HOST_VERIFICATION.md",
+    "bytes": 5139,
+    "sha256": "0DE240EE4F130694C8DF8AEBF6C8DCFFEEB15C5FC7950572007CDB0FCA195DFE"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\sensorless_sync.py",
+    "bytes": 5359,
+    "sha256": "40DF20D2152369CF5DF747F2382AD06BC6956D0D5AFBD83A5D44FD9310079551"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\sensorless_tab.py",
+    "bytes": 13122,
+    "sha256": "47931D9661E5E66FE479C90990CD1A567DBC03AD59D0F7EBA7ACB16931D92AB8"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\serial_link.py",
+    "bytes": 25592,
+    "sha256": "B3D0B811DCAE603CFD48A176AD9C24083A450B1274DC89B4330ECEB84387E825"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\smoke_test.py",
+    "bytes": 1530,
+    "sha256": "8B65446F61455C9381499A809BEFE8E05FAB169217838A35FB9C40FB40EF23CC"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\telemetry_subscriptions.py",
+    "bytes": 3201,
+    "sha256": "F8D939A321BDB051565FC655824538A11864ADF3B89BC6A248024065AEFB9124"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\test_align_live.py",
+    "bytes": 2505,
+    "sha256": "5FBD98AF5253817DB28C3B37D14A9CC2654E8543BEF847CE4CF57C23456C5ECD"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\test_autotune_watch.py",
+    "bytes": 2224,
+    "sha256": "98146979197DC39A851E8AF20838A241F5432F76CE4D40C169D15B8261D436CC"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\test_capture_scope_console.py",
+    "bytes": 11095,
+    "sha256": "6CE18006DC2218C6BEE537444E8DF83F9CD1A9BF4597B35AF5D59122F7804660"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\test_comm_transport_diagnostics.py",
+    "bytes": 3431,
+    "sha256": "B60466AC7A0AC72E8B50E7FADCC07AB2ADE47115790F84466A22E93E565C0895"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\test_command_tracker.py",
+    "bytes": 5812,
+    "sha256": "38E0FD74091494D3E3B661F7120F9CC1BFF2A673300C25164BC61A666FB89057"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\test_current_live.py",
+    "bytes": 3069,
+    "sha256": "F5E1F120952C1B927967169D99B0A985062A4A6E4EE0B50ECA382BE84C64A393"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\test_encoder_rate.py",
+    "bytes": 1958,
+    "sha256": "706594AF3C709F00A41EDB90F0EEEAF6128FE4254128844ED588A3DA675A35B1"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\test_gui_live.py",
+    "bytes": 3491,
+    "sha256": "F94903871A83DC56C50FA90CCA0920D13F00860FD0AD6F41AE73FCE8DAD409CD"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\test_gui_pipeline.py",
+    "bytes": 6103,
+    "sha256": "780D0CB27C495E07B08753FEDFBCABBF993D314FB75447AC9A7D0812B044862F"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\test_host_diagnostics.py",
+    "bytes": 3607,
+    "sha256": "F10AFBEB5E1DCC1F03A268739011194063BEF2344012CF5812D3EBFA0563A63F"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\test_ident_confirm.py",
+    "bytes": 4985,
+    "sha256": "A8B3CCE696AF821CAC9539A247B434DCA5CE30D33D2097C90B201321E52979F8"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\test_ident_live.py",
+    "bytes": 2738,
+    "sha256": "536C035B8FCDD98C15FFAC2DE0ECBE6AA2A7E94C8201C2F98C8EB71A200D7E33"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\test_ident_trace.py",
+    "bytes": 3522,
+    "sha256": "93717897071E9E03E535F5E5836002E4898136486CDC17DE2A107BC10EFBFA1D"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\test_impedance_cli.py",
+    "bytes": 3446,
+    "sha256": "E0FA83B0C6052A8E7F668DED18FC64FB7B25C061B56989B49F3E0C78407DD665"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\test_impedance_gui.py",
+    "bytes": 5120,
+    "sha256": "D481DF4F5DB41DAF0A5A742853E28A3BA69A6C6ABB7ECDCD05647EA55701B8F5"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\test_impedance.py",
+    "bytes": 9732,
+    "sha256": "82A1E2B91B33DBE7B12F2ED8969C25A7A80E2F0CEEE01F8DFC920829DA2CC2E0"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\test_integration_review_regressions.py",
+    "bytes": 5971,
+    "sha256": "01AEB830C16957F2AF543DD4DE1465456442C2310FA0800CBFB1CBA4E5E38133"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\test_job_client.py",
+    "bytes": 9348,
+    "sha256": "A7890F61F8C4A14E2DBCB5BCB3ED735C3CF667969876D201D0EBD22F5DC2C1BB"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\test_jobs_cli.py",
+    "bytes": 2930,
+    "sha256": "11F40248E979A6450AE684969130CAD682E312F8737762FBB0E9765275CEC5D7"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\test_jobs_gui.py",
+    "bytes": 5062,
+    "sha256": "121EB8454F85044A6BD49B03638EFFD36FC0367BCC3EEC60CB2C4B71A0B4F737"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\test_jobs_protocol.py",
+    "bytes": 2748,
+    "sha256": "B3DF28B36599B1C7702DDD844A51A65AEB3F2ED1D7805A4FE48756E9D98206A4"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\test_loopback.py",
+    "bytes": 17424,
+    "sha256": "50620AD2CBB532DFA4A01A4E60B7C17D6B8CB70BBEF9D7422B731FA983A87263"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\test_motor_view.py",
+    "bytes": 16372,
+    "sha256": "B17C9BAD139A7831D2CEDF76A401DA9629B51E93EDF19077B224AA326307C97F"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\test_offset_fine.py",
+    "bytes": 3392,
+    "sha256": "6131912A044B287AAF3DBF6A4302108E4177560003FDF16FD60F7A68E94ECAC2"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\test_offset_sweep.py",
+    "bytes": 3397,
+    "sha256": "659F17CC80C157F09D71410F51FB05381619232688E153B0E9A7B03EFA020FA8"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\test_param_transactions.py",
+    "bytes": 7845,
+    "sha256": "15952D93D2D7281656C94A00A4514F8735A75AED55205ABAADA0480C6F734E46"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\test_phase_live.py",
+    "bytes": 2605,
+    "sha256": "2037F1D3473386DE1EDE3C0E4EB34224944262F80C376DBE3F7C7353185C4A3E"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\test_pipeline_performance.py",
+    "bytes": 5936,
+    "sha256": "7DD228339D64FFE9CA17D6DCA15F3453EA02EDD6C2CDEA1A18F10CCBCEE92BFF"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\test_position_live.py",
+    "bytes": 3559,
+    "sha256": "3F1453D77ABA752F2E73491F9BF8D9310FC1E924CB064B8A282D2D4E406D7685"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\test_protocol.py",
+    "bytes": 8582,
+    "sha256": "8D7BBA7F0AD09CCEFA6A862F3D2F4F37C05D42A22AABEC9E2592C621963B8945"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\TEST_REPORT_LIVE.md",
+    "bytes": 7129,
+    "sha256": "D890FAF77A018586DDDCD706363CA0AF4BAE0987126F9446233CDC24238C2D29"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\test_runtime_controls.py",
+    "bytes": 7968,
+    "sha256": "B29E488410158EB8766C086C3D8AEFA6076CE06B375102D7164A7808B3F76545"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\test_scope_analysis.py",
+    "bytes": 8880,
+    "sha256": "A1A41B05D1DBD16E477697C41EA2E2BE9CF90E8E74BD2CDB17E6F533B1383BDD"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\test_sensorless_cli.py",
+    "bytes": 3084,
+    "sha256": "F41F7F4DEDD68CC982EABD0DC1EAE829329047A47DEE57A311B8E961D42813F8"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\test_sensorless_client.py",
+    "bytes": 8987,
+    "sha256": "16C94F2FBA84AA1188AFA6BFA02F8757EB0D87012A2A309C9B96172E5BDEA131"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\test_sensorless_gui.py",
+    "bytes": 4632,
+    "sha256": "F49D45652531F759704FA1D79C90A632DEB2A6D9286B68C35657425E3BA13B28"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\test_sensorless_protocol.py",
+    "bytes": 3975,
+    "sha256": "6C22F8A3649619DD4C87B3F1A6D4147B5F9224D3820948FEE6CD29573F59BB55"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\test_serial_stream.py",
+    "bytes": 22897,
+    "sha256": "22618A24361FF90D6C646134E033DE218598BD089EAFEA8334B64AB295D6B727"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\test_spec.py",
+    "bytes": 5190,
+    "sha256": "8879ACA2EB58B6EE5D8553D5EB0C3CAC2E8C0FB54BE97FEC8FDDFF8058F13289"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\test_speed_live.py",
+    "bytes": 3446,
+    "sha256": "5A34877B66FB569F8F7BFC4FC1316E5B7225D921B4D963234455146B47C82F4F"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\test_speed_path.py",
+    "bytes": 2508,
+    "sha256": "9EA2FB80ECED7FF5BA665B99F64EA6C016BA47017FA5BF63E218B8A69ECFC49B"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\test_telemetry_subscriptions.py",
+    "bytes": 3562,
+    "sha256": "DDA5B3A553B23343687E5E9AA6E085674F01C3908D9D2C200CE330017C9E8A1C"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\test_trace_live.py",
+    "bytes": 2176,
+    "sha256": "5150996E177E08C37B81754A7B4D29ECB7C2B92807794E6A0EA6CECD5CA3575E"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\test_transport_cli.py",
+    "bytes": 1922,
+    "sha256": "D7A8E4BBDFF30C580CD84DA0033617F3D086065C1FD69A007C99BD4BDB86055B"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\test_transport_stats.py",
+    "bytes": 1491,
+    "sha256": "4C2F3250300385A881E6C2431B0B62A745E84A289425176E8CDD4D01D9962BEF"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\test_tune_loop.py",
+    "bytes": 5556,
+    "sha256": "0E097BC37AB45F31182DF3523F9BFA9E468FB3EDC69A6AA977C0AFA48B230902"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\test_twin_transport_integration.py",
+    "bytes": 4062,
+    "sha256": "EFE2FA2123425E0B9393F6D079F6D715DD4E7DE568E121CCEEC9CE177647656C"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\test_winusb_native.py",
+    "bytes": 3076,
+    "sha256": "2D2249A50B96337AB676001F7F0459CC2C957FB2DA97683E4E82AFD96FD0DEC8"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\test_winusb_transport.py",
+    "bytes": 3493,
+    "sha256": "1EC41D23A10C2877416AD9FC0FC6C557A7511D800331265233C7837055933640"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\theme.py",
+    "bytes": 8354,
+    "sha256": "30A8388A52DDEED7479B39B1619D71147827DDCCCAF6BF568E3DB4B8B9565AED"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\transport_stats.py",
+    "bytes": 1093,
+    "sha256": "A7306338056049DEDEFF2DB5E55A0B4F05ADF995C7DB4B52A3B7F5DE4C071A9B"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\tune_loop.py",
+    "bytes": 13868,
+    "sha256": "666D8522039A27A3672C53D52F1C227D0B8A401C109E8B45830A29ABC396B601"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\TWIN_USB_GUIDE.md",
+    "bytes": 5681,
+    "sha256": "A37474962CC4B700F012CA3545661821E9FAD898758041681C9F8AA1C52A58A7"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\UI_VERIFICATION.md",
+    "bytes": 3952,
+    "sha256": "314C2120B7554986482D4C20C5F63FE01FE2D1C90DDEAB5FA7D4184DAEAA0788"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\Pyhton\\devil_foc_tool\\winusb_transport.py",
+    "bytes": 12451,
+    "sha256": "5514B5CABDECDA1CC2DA79BBB234670887F7D7B0329A2F5A027DC01DD7F8AD47"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\App\\Inc\\motor_app.h",
+    "bytes": 1751,
+    "sha256": "336B7D84A8D8A6CC083EDADBD75FBA7A5F22F676825D046F1EB116B86627D450"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\App\\Inc\\motor_config_store.h",
+    "bytes": 2572,
+    "sha256": "C30F1C5C363B3A09228F35A63F5CBED11045546F40F85395811B9EEF9A4FED2D"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\App\\Inc\\motor_protocol.h",
+    "bytes": 15719,
+    "sha256": "D964168EA7076334EF4B1CC6568D159292896153C636DC7DD62FD482A9C38559"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\App\\Inc\\motor_transport.h",
+    "bytes": 1663,
+    "sha256": "06D536DCCACA9658A611647915957BDA6AF535C207B143191C84C5C62C33AB3F"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\App\\Src\\motor_app.c",
+    "bytes": 19527,
+    "sha256": "AA1502DF153A9603C75D175B91694F2965ABCC7CEC4AB5602333E0E6E19CDD9B"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\App\\Src\\motor_config_store.c",
+    "bytes": 8593,
+    "sha256": "B668491730D9EB3ED7A64913F8E1CBFAFC61CF0FF85AB82E3778F74E0C989077"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\App\\Src\\motor_feedback_codec.c",
+    "bytes": 1319,
+    "sha256": "7786CF706D43C085E58CD0916CCC53F966CE81150A8AAEEF44B8E84134AB5318"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\App\\Src\\motor_protocol.c",
+    "bytes": 36106,
+    "sha256": "03A6E18DDA84FF4F7A52581CE84726900031596B7EC9048F916854F7548D0529"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\App\\Src\\motor_transport.c",
+    "bytes": 4564,
+    "sha256": "59E7021370DAD41268E909AFABED5E9C2FDC6FE4FC6ED12D2ED4E77B2881597E"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\Board\\Inc\\board_config.h",
+    "bytes": 3254,
+    "sha256": "902BACAAA46A6C0758B31E4A67BC97FC9B902134A439CB337FE645CE2D9CA727"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\Board\\Inc\\motor_board.h",
+    "bytes": 10197,
+    "sha256": "284F109866F513F32A1A271151A332954E5E51C8C2093E8D3766BDDBF2BD8BEE"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\Board\\Inc\\motor_devices.h",
+    "bytes": 3639,
+    "sha256": "C438EC63D50320525DC256AAB2837B8BF9C788FBE44B043417477ECF052E4CA7"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\Board\\Inc\\motor_feedback_adapter.h",
+    "bytes": 1083,
+    "sha256": "BE30B7B751BEABAD9A16E76FBF649418059A24D4D162106B133DFE8B06C20ACE"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\Board\\Inc\\motor_feedback.h",
+    "bytes": 6739,
+    "sha256": "DD9AEBA6093C4C06D31EDF8E70A60F6BE233AC24E24E153CA445524BE3B54FD4"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\Board\\Inc\\motor_flash.h",
+    "bytes": 572,
+    "sha256": "FE4E5385174BCC1E494ACDB781BEECB4D36D1D2B3B5EA29163712FFE63CE507B"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\Board\\Inc\\motor_impedance.h",
+    "bytes": 1926,
+    "sha256": "2607B2903B7C6FC17DCE0F2E10FB85C417808FE23762CD68020AED6DF77D2C9E"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\Board\\Inc\\motor_jobs.h",
+    "bytes": 4334,
+    "sha256": "4E3639769D8A41B222DBDC7D9810796A23426ACA5CD59BF79E5F526FC6B75E65"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\Board\\Inc\\motor_pwm_feedback.h",
+    "bytes": 1521,
+    "sha256": "D36FD108C41C8ECB3CDEDD1AB34AFF129588E58B4474EB029E4719EB73D8512C"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\Board\\Inc\\motor_tuning.h",
+    "bytes": 5624,
+    "sha256": "EDE312820696128C5E02F2C6BB0A15C526F5894152DFB0788836B76AA5C672CD"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\Board\\Src\\motor_board.c",
+    "bytes": 109135,
+    "sha256": "7D6CC7FC41AAEF637E7260C0D26EF8FC809D5B76C267436E7563725152D308FE"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\Board\\Src\\motor_devices.c",
+    "bytes": 11358,
+    "sha256": "1346DBF32E685AF192A0CC2CEA87CE5A8714D29D5F94D259B3633936C88D47D3"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\Board\\Src\\motor_feedback_adapter.c",
+    "bytes": 4342,
+    "sha256": "4D7025761468784E21096AC40321B4928AE924C8620EEF80E23D36ADC460B14F"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\Board\\Src\\motor_flash.c",
+    "bytes": 2837,
+    "sha256": "839BB82BD9DD2570EAA506708E84E052F5959403157AF83A5871DE9A8D024CAB"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\Board\\Src\\motor_pwm_feedback.c",
+    "bytes": 3233,
+    "sha256": "C71386CDF6EF4C0C64D935AABE5D4A6D4CD766FA05B99AFF4C1A472FF9630DB9"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\Board\\Src\\motor_tuning.c",
+    "bytes": 23208,
+    "sha256": "C1CEF408D425BE914F156EE7BDCE5C28EFC789A7F06E5607C0132FF12290A687"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\Core\\Inc\\adc.h",
+    "bytes": 1467,
+    "sha256": "A2B7D09772AEF4B697E49BA3A1324D4641539A4BE40976548877634DF477338E"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\Core\\Inc\\dma.h",
+    "bytes": 1393,
+    "sha256": "CA81391056A411962C83DB097580C964EF66C2B417ED80CADD3606FCB91A62D0"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\Core\\Inc\\FreeRTOSConfig.h",
+    "bytes": 7594,
+    "sha256": "D4C57B5834B2A520CD6ED2A9825E4D89F628E3C0E92B3207EA32C8259C577716"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\Core\\Inc\\gpio.h",
+    "bytes": 1313,
+    "sha256": "ED4DD400A061AD318521CF96AE903FE21D1ABA75FBB685603C3F78DB56DF226B"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\Core\\Inc\\main.h",
+    "bytes": 3051,
+    "sha256": "D0534ECEFCBF79595791B547A202BEBBD124C53AFD06BA567EF7CB045AC436FD"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\Core\\Inc\\spi.h",
+    "bytes": 1345,
+    "sha256": "51E00AA12BE5A066F96CB3EEA14F2E685CB6D3EA357A01B825D7226D2C1353D8"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\Core\\Inc\\stm32f4xx_hal_conf.h",
+    "bytes": 20006,
+    "sha256": "E64630B5504A1F691072705D67416F8CB7E6447D82F2C646BF949362FCADABD6"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\Core\\Inc\\stm32f4xx_it.h",
+    "bytes": 2086,
+    "sha256": "F44E53775DEC5FE885CBBEDA1E30B2B6216555E8433558F8C633570E2F078CD3"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\Core\\Inc\\tim.h",
+    "bytes": 1458,
+    "sha256": "0F6835D65A35029779BD7945F54838D50672F3C5A812FC814267894305392B66"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\Core\\Src\\adc.c",
+    "bytes": 13824,
+    "sha256": "DE593330D29A9A957C0226A8A1D0281202606782C4F0FF10D0CF1741D2376216"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\Core\\Src\\dma.c",
+    "bytes": 1919,
+    "sha256": "B23163280F9EF96CA580E59A84B6C5B87F539D4EEA7092ABD492A9AF56264BEE"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\Core\\Src\\freertos.c",
+    "bytes": 2306,
+    "sha256": "F7B53FB6295A63ACF4C3035DB3445917DA8D304862842E2F13E48C8ED5AD613A"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\Core\\Src\\gpio.c",
+    "bytes": 3547,
+    "sha256": "74852512E640497A1305A69862DA04B1F3DC2B6FFBB8C2F03918BCB0717B64E3"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\Core\\Src\\main.c",
+    "bytes": 7204,
+    "sha256": "9FD63580FC7BCF6FF27BA6ECCB7E3956A8ED8682E75EED2DB4E4AEABBE80BB1A"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\Core\\Src\\spi.c",
+    "bytes": 5034,
+    "sha256": "9CBDD210CCD9D87E0CD5E41D498C703271091BB27A223D76C31BA9012F1AC982"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\Core\\Src\\stm32f4xx_hal_msp.c",
+    "bytes": 2321,
+    "sha256": "BB0EFF9236B4F6EFD552EFBFE60A4392D1D94A0231854FF85B9998CD9B7AC79A"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\Core\\Src\\stm32f4xx_hal_timebase_tim.c",
+    "bytes": 4522,
+    "sha256": "815D8C1C72190C7C571F4CD3D64D465BAA7B127F04B05B29D7CE25FB5C1AADCF"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\Core\\Src\\stm32f4xx_it.c",
+    "bytes": 7544,
+    "sha256": "B5BDDEEB94EA2101183D4B1D8758EC200E9FFCD455EA010E54E486210D37118C"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\Core\\Src\\system_stm32f4xx.c",
+    "bytes": 27589,
+    "sha256": "CDEC0A2A4F0CFDE6EAE5BC16FCE9466367FB3E2986BDFAA673822B64548958FE"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\Core\\Src\\tim.c",
+    "bytes": 5266,
+    "sha256": "694DC757F84A0642555EE6440EC8F2C9CBBED86D53F19673395688F36B520015"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\tests\\.build\\motor_feedback_adapter_mutated.c",
+    "bytes": 4345,
+    "sha256": "7574607717D3D7CAB53F615BCBF6CE6C8CD77B72BD6BBC32A822CA2BF51E29C9"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\tests\\.build\\motor_pwm_feedback_without_deadline.c",
+    "bytes": 3065,
+    "sha256": "D82A925B4741685C02C769D7BD7F8F1785925F61A9536357F323AB014C0CEF17"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\tests\\.build\\review_tune_noise.c",
+    "bytes": 423,
+    "sha256": "72B66AE639150D79587B921325D9C5B1F5F4A812E4580B6EFF2420B06CA38424"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\tests\\.build\\review_tune_rates.c",
+    "bytes": 571,
+    "sha256": "AAD8A7BCFC4749733E4177F635DF44212734E0E447EC1DCBA222C38B6D8F99FB"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\tests\\board_mocks\\adc.h",
+    "bytes": 1143,
+    "sha256": "F0B4ED3718F84E2208D91B6EB5AA9FD2BBE55E6F721774DF5F8C73B7446CBC67"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\tests\\board_mocks\\spi.h",
+    "bytes": 510,
+    "sha256": "82E60179B83049D0F220D05AAD92748CE3963BAB3B62F1EECDAFDB388FF11E44"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\tests\\board_mocks\\tim.h",
+    "bytes": 1004,
+    "sha256": "67F1A0A52D03ADDD20A362FE399DD1B972D52BE2879D543BE686A0D2EFC6171F"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\tests\\cdc_mocks\\usbd_cdc.h",
+    "bytes": 1196,
+    "sha256": "43D39A71451E3965365534CBAD1BBEDA550936980E4434948E7FA89E476C83F2"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\tests\\flash_mocks\\stm32f4xx_hal.h",
+    "bytes": 1243,
+    "sha256": "38DE683E2242F9E94C88FCEF30BD87D7BD0DF868E7E9776081FB699A78C41A4B"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\tests\\mocks\\stm32f4xx_hal.h",
+    "bytes": 1032,
+    "sha256": "F143FC096E7BB0C763D67122C1F4C96F8A63EDB4A7C49513050D2E88B51DD353"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\tests\\mocks\\usbd_cdc_if.h",
+    "bytes": 351,
+    "sha256": "39CB274AFA7A276EEDE2FA3DB5E9F1A4244B25D037CED4017A7702A2AC105FB8"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\tests\\run_board_tests.ps1",
+    "bytes": 1418,
+    "sha256": "9BC5531E5E7986BA3044464AC0DB88C35B999C619EDD5035B80BED2ACB5252D9"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\tests\\run_feedback_protocol_tests.ps1",
+    "bytes": 1935,
+    "sha256": "FB4CB4B7B6B5406FC7366BAE7C6957EDD8D06A63009DD18FB7222B413D71363B"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\tests\\run_pwm_feedback_tests.ps1",
+    "bytes": 635,
+    "sha256": "620449A9E432FB19C595A3C7DEB3B7E4107A9F20D58B7FE6FEFF1F4851F800A4"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\tests\\run_store_tests.ps1",
+    "bytes": 1206,
+    "sha256": "6579BBFD9AF4A36D456678D57EC4F8BF21997323AB26C2AF0D5B45B2A4A085CA"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\tests\\run_tests.ps1",
+    "bytes": 2214,
+    "sha256": "56BF66AA46CC5BEB145E7EA4A9C0CC75AC21DDB736C59602437E7A865D36CFFA"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\tests\\run_transport_tests.ps1",
+    "bytes": 1988,
+    "sha256": "73C2E213FDB354AE850CC0C91281686B7DCBD1CA3D7673B5375A0E389F1319B5"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\tests\\run_tuning_tests.ps1",
+    "bytes": 630,
+    "sha256": "DA0F3E9BC853F406F29325AC6B2749DA584E9C10BD40B5277F72077BC1173D56"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\tests\\test_app.c",
+    "bytes": 43637,
+    "sha256": "3A24F58609483EE5D81BAAD12B7B58A0B3C6F9C91F26254A7923626BBDFB07BE"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\tests\\test_board.c",
+    "bytes": 44450,
+    "sha256": "0BDA631597D423B8FB5D42FF7954AE9C715F6872642B84F4568DBB3F5F69E120"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\tests\\test_cdc_if.c",
+    "bytes": 3606,
+    "sha256": "A58233D918E1DBE4AD646BD041A94F5D4E3FF43BA2BC66685AB7FA828A0D9701"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\tests\\test_config_store.c",
+    "bytes": 8778,
+    "sha256": "A8038CDFBE144E6EC10BB9DFEDB90181FBBF19E8B538854E0F826C2651A0B09C"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\tests\\test_devices.c",
+    "bytes": 4277,
+    "sha256": "B0AD304996204CC40A13703F575D94E09B88E6C99B57BBC55B9AF86FEDA8C4C3"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\tests\\test_feedback_adapter.c",
+    "bytes": 4936,
+    "sha256": "4BE378C204C905631358605A180E748DB280B9ECAE35A0AAC601F9BBE129622D"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\tests\\test_feedback_codec.c",
+    "bytes": 1511,
+    "sha256": "0052E6BA216DD5631BE99BBAB7587262B8F3665305D4BB94C61273A0F3C1FD0D"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\tests\\test_flash.c",
+    "bytes": 3102,
+    "sha256": "D07BD67AEDCC9195915E5014F0691B90B34A0D39B6005B3C7F1A6C4A2F60EFEC"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\tests\\test_pwm_feedback.c",
+    "bytes": 5317,
+    "sha256": "A2BFEB1CBAC2159B5BE8C1F6B39820AC37AE599BE8166D8AF8D03957AAAFA6DF"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\tests\\test_transport.c",
+    "bytes": 5293,
+    "sha256": "E8CC0030B0878413FDF4F9DB695864740108D08335F720A0E4C657F961664385"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\tests\\test_tuning.c",
+    "bytes": 15782,
+    "sha256": "63C38352087CF8CDFC903D3495C08CF8F8C947026C69EEA6C97BB42F61EC8AD5"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\tests\\test_winusb_class.c",
+    "bytes": 5213,
+    "sha256": "EE33C42C148C3C3F43893C8B5161658C24B257DDE07AD48C1CD0BE400D76DB97"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\tests\\test_winusb_router.c",
+    "bytes": 3235,
+    "sha256": "7846BD816905CCC9C83A6E6C4CCE0BD04C7ECA7929B39D4264F0CC1109D9C10B"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\tests\\vendor_mocks\\usbd_conf.h",
+    "bytes": 522,
+    "sha256": "90E2C089DDCD69812623EBDB39F97C09316FB0626A17F33FDD7F4E37CD41E05F"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\tools\\build_keil.ps1",
+    "bytes": 4108,
+    "sha256": "9C0F48AFA28F120844A26261F3B1EDDA9ED113CDC9404E78ADA66BC77E560D6C"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\tools\\pdf_text.py",
+    "bytes": 3521,
+    "sha256": "A20D3B13EFD2B832FF89057C11E5AF3E861EE233E1E45E4A65FC3144CE21EC66"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\USB_DEVICE\\App\\motor_usb.c",
+    "bytes": 1090,
+    "sha256": "282A3314546C2D23293974F042F3FCFD502143D5524E334FAB8085D13581EB3C"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\USB_DEVICE\\App\\usb_device.c",
+    "bytes": 2666,
+    "sha256": "01A601D474AC32B3B204D47B5F3F4EE9A01E73A62A425283ACF9EE61FCC3B89F"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\USB_DEVICE\\App\\usb_device.h",
+    "bytes": 2336,
+    "sha256": "5DA12DA5450C1E4344D68BEB710E530DA7D728C6E831A93442614446F84757B1"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\USB_DEVICE\\App\\usbd_cdc_if.c",
+    "bytes": 10144,
+    "sha256": "3654320EBC94C5594DF384A8747A2E090037EB37D295757DAAA85CB5F799DD56"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\USB_DEVICE\\App\\usbd_cdc_if.h",
+    "bytes": 2773,
+    "sha256": "915C17946FCB1D45EF6DD07CEEA64EA4EEEBE825F4752E579E8A4E4DA348FE26"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\USB_DEVICE\\App\\usbd_desc.c",
+    "bytes": 12805,
+    "sha256": "356D72BEC56485CDE2FEA3E834248DBABA09948BAEDEE3C29DB2F48170AFF20A"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\USB_DEVICE\\App\\usbd_desc.h",
+    "bytes": 2977,
+    "sha256": "83A62CCB55BCCF523D01BD4A38C02B2B3CA7AF5D020E1F67F0654B9722605D0A"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\USB_DEVICE\\App\\usbd_motor_winusb.c",
+    "bytes": 6606,
+    "sha256": "A8E01FB6507FA74AFD19123C07B8AE02BC65B631E2308E5BB9D63351457F9683"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\USB_DEVICE\\App\\usbd_motor_winusb.h",
+    "bytes": 565,
+    "sha256": "FB2984F64B8AEB4489D0C5BD3530A6E34FCF48909B59A2A6F28E6F572793FA38"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\USB_DEVICE\\Target\\usbd_conf.c",
+    "bytes": 19896,
+    "sha256": "823C722BE6911E988A0712D2F3A6B7DCD0051255F66A044F54E9264A80CBD9C6"
+  },
+  {
+    "path": "C:\\Users\\78150\\Desktop\\STM32\\FOC\\Devil FOC\\devil_foc_odrive_d\\USB_DEVICE\\Target\\usbd_conf.h",
+    "bytes": 4269,
+    "sha256": "5EAC7580EEF1F531310E4334F2B6F42EBA10DF4220CD8E1A38D534A0BCD161B5"
+  }
+]

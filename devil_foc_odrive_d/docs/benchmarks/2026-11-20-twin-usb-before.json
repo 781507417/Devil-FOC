@@ -1,0 +1,97 @@
+{
+  "date": "2026-11-20",
+  "phase": "before twin/USB optimization",
+  "kind": "in-memory only; no physical USB or device enumeration",
+  "runs": [
+    {
+      "implementation": "buffered/event",
+      "frames": 20000,
+      "decoded": 20000,
+      "bytes": 2440000,
+      "dispatch_seconds": 0.262864,
+      "dispatch_frames_per_s": 76085,
+      "dispatch_MB_per_s": 9.282,
+      "fragmented_binary_text_leak": "",
+      "memory_tx_requests": 100,
+      "memory_enqueue_to_write_ms": {
+        "mean": 0.0397,
+        "p50": 0.0375,
+        "p95": 0.0647,
+        "max": 0.1686
+      },
+      "note": "In-process memory simulation only; no hardware USB latency measured"
+    },
+    {
+      "implementation": "buffered/event",
+      "frames": 20000,
+      "decoded": 20000,
+      "bytes": 2440000,
+      "dispatch_seconds": 0.275238,
+      "dispatch_frames_per_s": 72664,
+      "dispatch_MB_per_s": 8.865,
+      "fragmented_binary_text_leak": "",
+      "memory_tx_requests": 100,
+      "memory_enqueue_to_write_ms": {
+        "mean": 0.0398,
+        "p50": 0.0371,
+        "p95": 0.0692,
+        "max": 0.1499
+      },
+      "note": "In-process memory simulation only; no hardware USB latency measured"
+    },
+    {
+      "implementation": "buffered/event",
+      "frames": 20000,
+      "decoded": 20000,
+      "bytes": 2440000,
+      "dispatch_seconds": 0.287033,
+      "dispatch_frames_per_s": 69678,
+      "dispatch_MB_per_s": 8.501,
+      "fragmented_binary_text_leak": "",
+      "memory_tx_requests": 100,
+      "memory_enqueue_to_write_ms": {
+        "mean": 0.0404,
+        "p50": 0.0394,
+        "p95": 0.0629,
+        "max": 0.149
+      },
+      "note": "In-process memory simulation only; no hardware USB latency measured"
+    },
+    {
+      "implementation": "buffered/event",
+      "frames": 20000,
+      "decoded": 20000,
+      "bytes": 2440000,
+      "dispatch_seconds": 0.257406,
+      "dispatch_frames_per_s": 77698,
+      "dispatch_MB_per_s": 9.479,
+      "fragmented_binary_text_leak": "",
+      "memory_tx_requests": 100,
+      "memory_enqueue_to_write_ms": {
+        "mean": 0.0406,
+        "p50": 0.0393,
+        "p95": 0.0658,
+        "max": 0.2016
+      },
+      "note": "In-process memory simulation only; no hardware USB latency measured"
+    },
+    {
+      "implementation": "buffered/event",
+      "frames": 20000,
+      "decoded": 20000,
+      "bytes": 2440000,
+      "dispatch_seconds": 0.258614,
+      "dispatch_frames_per_s": 77335,
+      "dispatch_MB_per_s": 9.435,
+      "fragmented_binary_text_leak": "",
+      "memory_tx_requests": 100,
+      "memory_enqueue_to_write_ms": {
+        "mean": 0.0414,
+        "p50": 0.0396,
+        "p95": 0.0647,
+        "max": 0.2312
+      },
+      "note": "In-process memory simulation only; no hardware USB latency measured"
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+[
+  {
+    "script": "test_protocol.py",
+    "returncode": 0,
+    "failed": false,
+    "elapsed_s": 0.105,
+    "stdout": "PASS: test_crc_matches_binascii\nPASS: test_diag_layout\nPASS: test_frame_build_matches_firmware\nPASS: test_param_display_and_parse\nPASS: test_params_metadata\nPASS: test_parser_byte_by_byte\nPASS: test_parser_roundtrip_and_resync\nPASS: test_payload_builders\nPASS: test_status_layout\nPASS: test_telemetry_layout\nPASS: test_text_of_extracts_lines\n全部 11 项协议测试通过。\n",
+    "stderr": ""
+  },
+  {
+    "script": "test_spec.py",
+    "returncode": 0,
+    "failed": false,
+    "elapsed_s": 0.053,
+    "stdout": "PASS: test_channels_table\nPASS: test_diag_message_size_is_47\nPASS: test_fixed_messages_roundtrip\nPASS: test_generated_constants_match_codes\nPASS: test_message_table_consistency\nPASS: test_status_float_keys_match_firmware_order\nPASS: test_status_message_size_is_88\n全部 7 项数据表测试通过。\n",
+    "stderr": ""
+  },
+  {
+    "script": "test_param_transactions.py",
+    "returncode": 0,
+    "failed": false,
+    "elapsed_s": 0.537,
+    "stdout": "",
+    "stderr": "...........\n----------------------------------------------------------------------\nRan 11 tests in 0.347s\n\nOK\n"
+  },
+  {
+    "script": "test_serial_stream.py",
+    "returncode": 0,
+    "failed": false,
+    "elapsed_s": 0.286,
+    "stdout": "",
+    "stderr": "test_bad_crc_drops_printable_payload_and_recovers (__main__.DecoderTests.test_bad_crc_drops_printable_payload_and_recovers) ... ok\ntest_bad_length_quarantines_and_resyncs (__main__.DecoderTests.test_bad_length_quarantines_and_resyncs) ... ok\ntest_bytewise_and_embedded_markers_newlines (__main__.DecoderTests.test_bytewise_and_embedded_markers_newlines) ... ok\ntest_every_fragment_boundary_hides_binary_payload (__main__.DecoderTests.test_every_fragment_boundary_hides_binary_payload) ... ok\ntest_large_noise_does_not_accumulate_retained_state (__main__.DecoderTests.test_large_noise_does_not_accumulate_retained_state) ... ok\ntest_legacy_frame_parser_and_text_helper (__main__.DecoderTests.test_legacy_frame_parser_and_text_helper) ... ok\ntest_partial_timeout_is_bounded_and_recovers (__main__.DecoderTests.test_partial_timeout_is_bounded_and_recovers) ... ok\ntest_random_fragmentation_and_multiple_frames (__main__.DecoderTests.test_random_fragmentation_and_multiple_frames) ... ok\ntest_timeout_can_recover_nested_good_frame (__main__.DecoderTests.test_timeout_can_recover_nested_good_frame) ... ok\ntest_buffered_console_flood_has_no_per_chunk_signals (__main__.LinkTests.test_buffered_console_flood_has_no_per_chunk_signals) ... ok\ntest_buffered_fragment_probe_reads_console_not_disabled_signal (__main__.LinkTests.test_buffered_fragment_probe_reads_console_not_disabled_signal) ... ok\ntest_buffered_samples_sink_metadata_and_drop_counts (__main__.LinkTests.test_buffered_samples_sink_metadata_and_drop_counts) ... ok\ntest_close_nonblocking_refuses_reopen_until_worker_exits (__main__.LinkTests.test_close_nonblocking_refuses_reopen_until_worker_exits) ... ok\ntest_console_chunk_limit_raw_optin_and_fifo (__main__.LinkTests.test_console_chunk_limit_raw_optin_and_fifo) ... ok\ntest_console_oversize_utf8_and_close_clear (__main__.LinkTests.test_console_oversize_utf8_and_close_clear) ... ok\ntest_default_signals_raw_optin_and_control_only (__main__.LinkTests.test_default_signals_raw_optin_and_control_only) ... ok\ntest_explicit_sequence_validation (__main__.LinkTests.test_explicit_sequence_validation) ... ok\ntest_full_stop_queue_rejects_new_stop_without_evicting_existing (__main__.LinkTests.test_full_stop_queue_rejects_new_stop_without_evicting_existing) ... ok\ntest_idle_tx_wakes_event_instead_of_waiting_poll_timeout (__main__.LinkTests.test_idle_tx_wakes_event_instead_of_waiting_poll_timeout) ... ok\ntest_idle_worker_expires_partial_frame_without_new_input (__main__.LinkTests.test_idle_worker_expires_partial_frame_without_new_input) ... ok\ntest_malformed_payload_not_delivered_to_control_manager (__main__.LinkTests.test_malformed_payload_not_delivered_to_control_manager) ... ok\ntest_multi_axis_and_duplicate_stops_survive_priority_cancellation (__main__.LinkTests.test_multi_axis_and_duplicate_stops_survive_priority_cancellation) ... ok\ntest_none_returning_legacy_transport_compatibility (__main__.LinkTests.test_none_returning_legacy_transport_compatibility) ... ok\ntest_other_priority_traffic_does_not_overtake_stops (__main__.LinkTests.test_other_priority_traffic_does_not_overtake_stops) ... ok\ntest_partial_write_disconnects_without_success_signal (__main__.LinkTests.test_partial_write_disconnects_without_success_signal) ... ok\ntest_priority_stop_cancels_queued_start_and_target_atomically (__main__.LinkTests.test_priority_stop_cancels_queued_start_and_target_atomically) ... ok\ntest_queue_bounds_and_discard_pending (__main__.LinkTests.test_queue_bounds_and_discard_pending) ... ok\ntest_receive_read_size_is_bounded (__main__.LinkTests.test_receive_read_size_is_bounded) ... ok\ntest_sink_exception_does_not_kill_dispatch_or_mutate_ring (__main__.LinkTests.test_sink_exception_does_not_kill_dispatch_or_mutate_ring) ... ok\ntest_tx_budget_allows_rx_with_backlogged_tx (__main__.LinkTests.test_tx_budget_allows_rx_with_backlogged_tx) ... ok\n\n----------------------------------------------------------------------\nRan 30 tests in 0.123s\n\nOK\n"
+  },
+  {
+    "script": "test_command_tracker.py",
+    "returncode": 0,
+    "failed": false,
+    "elapsed_s": 0.133,
+    "stdout": "",
+    "stderr": ".............\n----------------------------------------------------------------------\nRan 13 tests in 0.002s\n\nOK\n"
+  },
+  {
+    "script": "test_capture_scope_console.py",
+    "returncode": 0,
+    "failed": false,
+    "elapsed_s": 1.383,
+    "stdout": "",
+    "stderr": "............\n----------------------------------------------------------------------\nRan 12 tests in 0.845s\n\nOK\n"
+  },
+  {
+    "script": "test_gui_pipeline.py",
+    "returncode": 0,
+    "failed": false,
+    "elapsed_s": 1.979,
+    "stdout": "",
+    "stderr": ".....\n----------------------------------------------------------------------\nRan 5 tests in 1.427s\n\nOK\n"
+  },
+  {
+    "script": "test_host_diagnostics.py",
+    "returncode": 0,
+    "failed": false,
+    "elapsed_s": 0.402,
+    "stdout": "",
+    "stderr": ".......\n----------------------------------------------------------------------\nRan 7 tests in 0.129s\n\nOK\n"
+  },
+  {
+    "script": "test_integration_review_regressions.py",
+    "returncode": 0,
+    "failed": false,
+    "elapsed_s": 1.144,
+    "stdout": "",
+    "stderr": "........\n----------------------------------------------------------------------\nRan 8 tests in 0.396s\n\nOK\n"
+  },
+  {
+    "script": "test_scope_analysis.py",
+    "returncode": 0,
+    "failed": false,
+    "elapsed_s": 1.498,
+    "stdout": "",
+    "stderr": "...............\n----------------------------------------------------------------------\nRan 15 tests in 0.924s\n\nOK\n"
+  },
+  {
+    "script": "test_tune_loop.py",
+    "returncode": 0,
+    "failed": false,
+    "elapsed_s": 0.359,
+    "stdout": "iq_a: 稳态 1 ，误差 +0，纹波 0，超调 0.00%\n10-90%时间=0.0，观察到的整定时间=1.0（仅当前采样窗口）\n只读预检: 状态={'command_count': 0, 'last_command_ok': True, 'state': 0, 'faults': 0, 'calibrated': True, 'aligned': True, 'vbus': 24.0, 'motor': 0} 参数={261: 0.1, 263: 0.1, 270: 0.1, 271: 0.1, 296: 0.1}\n未指定 --execute：不发停止、启动、目标、遥测配置或参数写入。\niq_a: 稳态 0.3 ，误差 +0，纹波 0，超调 0.00%\n10-90%时间=0.0，观察到的整定时间=0.1（仅当前采样窗口）\n时轴为主机接收时间，包含通信/启动延迟；不用于证明 20 kHz 电流环时序。\n",
+    "stderr": "............\n----------------------------------------------------------------------\nRan 12 tests in 0.114s\n\nOK\n"
+  },
+  {
+    "script": "test_loopback.py",
+    "returncode": 0,
+    "failed": false,
+    "elapsed_s": 0.678,
+    "stdout": "PASS: INFO {'proto': 1, 'motors': 2, 'fw': '1.3.0'}\nPASS: STATUS iq=1.50 speed=12.00 vbus=24.0 pos_t=3.25\nPASS: SET_TARGET ACK seq=3\nPASS: MOTOR_ACTION ACK\nPASS: TELEMETRY stream (5 frames @ divider=5)\nPASS: telemetry stopped\nPASS: PARAM_GET/SET\nPASS: text command coexists (device saw 'm0 status', host saw 'QUEUED m0 status')\nPASS: device received 8 frames in expected order\nPASS: DIAG snapshot\nPASS: NAK paths (readonly/motor/param)\nERROR: 丢弃畸形帧 cmd=0x82: payload length 20 != 88\nPASS: malformed frame dropped safely\n全部端到端联调测试通过。\n",
+    "stderr": ""
+  },
+  {
+    "script": "test_jobs_protocol.py",
+    "returncode": 0,
+    "failed": false,
+    "elapsed_s": 0.099,
+    "stdout": "",
+    "stderr": "......\n----------------------------------------------------------------------\nRan 6 tests in 0.000s\n\nOK\n"
+  },
+  {
+    "script": "test_job_client.py",
+    "returncode": 0,
+    "failed": false,
+    "elapsed_s": 0.189,
+    "stdout": "",
+    "stderr": "...........\n----------------------------------------------------------------------\nRan 11 tests in 0.016s\n\nOK\n"
+  },
+  {
+    "script": "test_jobs_gui.py",
+    "returncode": 0,
+    "failed": false,
+    "elapsed_s": 1.756,
+    "stdout": "",
+    "stderr": ".....\n----------------------------------------------------------------------\nRan 5 tests in 1.157s\n\nOK\n"
+  },
+  {
+    "script": "test_jobs_cli.py",
+    "returncode": 0,
+    "failed": false,
+    "elapsed_s": 1.428,
+    "stdout": "",
+    "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 1.240s\n\nOK\n"
+  },
+  {
+    "script": "test_sensorless_protocol.py",
+    "returncode": 0,
+    "failed": false,
+    "elapsed_s": 0.252,
+    "stdout": "",
+    "stderr": "......\n----------------------------------------------------------------------\nRan 6 tests in 0.005s\n\nOK\n"
+  },
+  {
+    "script": "test_sensorless_client.py",
+    "returncode": 0,
+    "failed": false,
+    "elapsed_s": 0.222,
+    "stdout": "",
+    "stderr": "........\n----------------------------------------------------------------------\nRan 8 tests in 0.023s\n\nOK\n"
+  },
+  {
+    "script": "test_sensorless_gui.py",
+    "returncode": 0,
+    "failed": false,
+    "elapsed_s": 1.968,
+    "stdout": "",
+    "stderr": "....\n----------------------------------------------------------------------\nRan 4 tests in 1.572s\n\nOK\n"
+  },
+  {
+    "script": "test_sensorless_cli.py",
+    "returncode": 0,
+    "failed": false,
+    "elapsed_s": 2.075,
+    "stdout": "",
+    "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 1.446s\n\nOK\n"
+  },
+  {
+    "script": "test_runtime_controls.py",
+    "returncode": 0,
+    "failed": false,
+    "elapsed_s": 2.39,
+    "stdout": "",
+    "stderr": ".........\n----------------------------------------------------------------------\nRan 9 tests in 0.848s\n\nOK\n"
+  },
+  {
+    "script": "test_impedance.py",
+    "returncode": 0,
+    "failed": false,
+    "elapsed_s": 0.481,
+    "stdout": "",
+    "stderr": ".............\n----------------------------------------------------------------------\nRan 13 tests in 0.034s\n\nOK\n"
+  },
+  {
+    "script": "test_impedance_gui.py",
+    "returncode": 0,
+    "failed": false,
+    "elapsed_s": 2.894,
+    "stdout": "",
+    "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 1.117s\n\nOK\n"
+  },
+  {
+    "script": "test_impedance_cli.py",
+    "returncode": 0,
+    "failed": false,
+    "elapsed_s": 0.502,
+    "stdout": "",
+    "stderr": ".....\n----------------------------------------------------------------------\nRan 5 tests in 0.011s\n\nOK\n"
+  },
+  {
+    "script": "test_pipeline_performance.py",
+    "returncode": 0,
+    "failed": false,
+    "elapsed_s": 2.102,
+    "stdout": "",
+    "stderr": ".........\n----------------------------------------------------------------------\nRan 9 tests in 0.767s\n\nOK\n"
+  },
+  {
+    "script": "test_motor_view.py",
+    "returncode": 0,
+    "failed": false,
+    "elapsed_s": 1.544,
+    "stdout": "",
+    "stderr": "..............................\n----------------------------------------------------------------------\nRan 30 tests in 1.004s\n\nOK\n"
+  },
+  {
+    "script": "test_winusb_transport.py",
+    "returncode": 0,
+    "failed": false,
+    "elapsed_s": 0.591,
+    "stdout": "",
+    "stderr": "........\n----------------------------------------------------------------------\nRan 8 tests in 0.002s\n\nOK\n"
+  },
+  {
+    "script": "test_winusb_native.py",
+    "returncode": 0,
+    "failed": false,
+    "elapsed_s": 0.56,
+    "stdout": "",
+    "stderr": ".....\n----------------------------------------------------------------------\nRan 5 tests in 0.034s\n\nOK\n"
+  },
+  {
+    "script": "test_transport_stats.py",
+    "returncode": 0,
+    "failed": false,
+    "elapsed_s": 0.509,
+    "stdout": "",
+    "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.113s\n\nOK\n"
+  },
+  {
+    "script": "test_transport_cli.py",
+    "returncode": 0,
+    "failed": false,
+    "elapsed_s": 0.631,
+    "stdout": "",
+    "stderr": "....\n----------------------------------------------------------------------\nRan 4 tests in 0.081s\n\nOK\n"
+  },
+  {
+    "script": "test_telemetry_subscriptions.py",
+    "returncode": 0,
+    "failed": false,
+    "elapsed_s": 0.376,
+    "stdout": "",
+    "stderr": ".........\n----------------------------------------------------------------------\nRan 9 tests in 0.002s\n\nOK\n"
+  },
+  {
+    "script": "test_twin_transport_integration.py",
+    "returncode": 0,
+    "failed": false,
+    "elapsed_s": 3.366,
+    "stdout": "",
+    "stderr": ".....\n----------------------------------------------------------------------\nRan 5 tests in 1.581s\n\nOK\n"
+  },
+  {
+    "script": "test_comm_transport_diagnostics.py",
+    "returncode": 0,
+    "failed": false,
+    "elapsed_s": 0.852,
+    "stdout": "",
+    "stderr": ".......\n----------------------------------------------------------------------\nRan 7 tests in 0.302s\n\nOK\n"
+  }
+]

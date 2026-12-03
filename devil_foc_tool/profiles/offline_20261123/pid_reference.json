@@ -1,0 +1,72 @@
+{
+  "profile_version": 1,
+  "created_at": "2026-11-23",
+  "firmware": "1.9.1",
+  "motors": 1,
+  "validation": "gain values from the recorded PID runs; configuration and zero are not included",
+  "model_report_sha256": "c8b6fc2ce94d04f4ebff708343f7d11f7715ae5ef809e65189f219fd864d6d1e",
+  "prerequisites": {
+    "current_period_s": 5e-05,
+    "speed_divider": 20,
+    "current_filter_alpha": 0.2,
+    "speed_filter_alpha": 0.2
+  },
+  "note": "仅增益，不切算法、不启动、不保存Flash。先停止并逐项回读；模型假设不等于电机辨识。SMC Kp与PID共用，切回PID前恢复参考增益。",
+  "name": "2026-11-22实测PID增益参考",
+  "entries": [
+    {
+      "id": "0x0101",
+      "name": "电流环 Kp",
+      "unit": "V/A",
+      "value": 0.6000000238418579
+    },
+    {
+      "id": "0x0102",
+      "name": "电流环 Ki",
+      "unit": "",
+      "value": 25.0
+    },
+    {
+      "id": "0x0113",
+      "name": "电流环 Kd",
+      "unit": "",
+      "value": 0.0
+    },
+    {
+      "id": "0x0103",
+      "name": "速度环 Kp",
+      "unit": "A·s/rad",
+      "value": 0.4000000059604645
+    },
+    {
+      "id": "0x0104",
+      "name": "速度环 Ki",
+      "unit": "",
+      "value": 2.0
+    },
+    {
+      "id": "0x0114",
+      "name": "速度环 Kd",
+      "unit": "",
+      "value": 0.0
+    },
+    {
+      "id": "0x0111",
+      "name": "位置环 Kp",
+      "unit": "1/s",
+      "value": 10.0
+    },
+    {
+      "id": "0x0112",
+      "name": "位置环 Ki",
+      "unit": "",
+      "value": 0.0
+    },
+    {
+      "id": "0x0115",
+      "name": "位置环 Kd",
+      "unit": "",
+      "value": 0.0
+    }
+  ]
+}
