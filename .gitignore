@@ -11,3 +11,10 @@
 **/__pycache__/
 *.py[cod]
 *.log
+
+# Historical prototype projects stay in the local developer workspace.
+/devil_foc/
+/devil_foc_drv8303/
+/devil_foc_odrive/
+/devil_foc_stm32F407/
+/user_code/

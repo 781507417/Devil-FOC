@@ -17,10 +17,13 @@
 | --- | --- | --- |
 | `foc_lib` | 可移植 FOC 控制核心(C99,无 HAL/RTOS 依赖)与主机测试 | 维护中 |
 | `devil_foc_odrive_d` | 双电机参考实现(App/Board 分层 + USB CDC) | 维护中 |
-| `devil_foc_odrive` | 单电机中间版本,硬件回调抽象的雏形 | 历史参考 |
-| `devil_foc` | 最早的 F407 调试工程,引用顶层 `user_code` | 历史 |
-| `devil_foc_stm32F407`、`devil_foc_drv8303` | F407 精简/驱动变体(后者驱动为空壳) | 历史 |
-| `user_code`、`backups`、`.vscode` | 早期共享算法(GBK)、重构前归档、编辑器配置 | 归档 |
+| `devil_foc_odrive` | 单电机中间版本,硬件回调抽象的雏形 | 本地历史,远端不发布 |
+| `devil_foc` | 最早的 F407 调试工程,引用顶层 `user_code` | 本地历史,远端不发布 |
+| `devil_foc_stm32F407`、`devil_foc_drv8303` | F407 精简/驱动变体(后者驱动为空壳) | 本地历史,远端不发布 |
+| `user_code` | 早期共享算法(GBK) | 本地历史,远端不发布 |
+| `backups`、`.vscode` | 重构前归档、编辑器配置 | 归档 |
+
+公开远端只发布 `devil_foc_odrive_d`、`foc_lib`、`devil_foc_tool` 及其文档。上表中的历史工程仍保存在开发者本地工作区，并由 `.gitignore` 排除，不会因本地构建或调试重新进入 Git。
 
 ## 代码框架
 

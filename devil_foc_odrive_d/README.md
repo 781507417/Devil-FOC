@@ -14,7 +14,7 @@
 
 **1.7.0 更新**：CDC 控制/遥测独立队列与批量发送、可选独立 WinUSB 构建、传输统计接口；上位机增加轻量 2D 电机视图与 CSV 回放。使用方法见 [上位机说明](../devil_foc_tool/TWIN_USB_GUIDE.md)，离线数据见 [验证记录](docs/benchmarks/2026-11-20-twin-usb-verification.md)。未进行设备连接或烧录。
 
-工程同时保留 MKS ODrive Mini V1.0 单轴和 ODrive v3.6 双轴。双轴编码器片选使用 GPIO_3（PA2）和 GPIO_4（PA3）。实机状态、历史验证和协议契约见 [文档索引](docs/README.md)。[MKS 原理图](<../devil_foc_odrive/MKS ODRIVE MINI V1.0 Schematic.pdf>) · [ODrive v3.6 图纸](schematic_v3.6.pdf)
+工程同时保留 MKS ODrive Mini V1.0 单轴和 ODrive v3.6 双轴。双轴编码器片选使用 GPIO_3（PA2）和 GPIO_4（PA3）。实机状态、历史验证和协议契约见 [文档索引](docs/README.md)。[MKS 原理图](<../docs/hardware/MKS ODRIVE MINI V1.0 Schematic.pdf>) · [ODrive v3.6 图纸](schematic_v3.6.pdf)
 
 STM32F405RGT6 + DRV8301 + AS5047，配套 [上位机与 Windows 包](../devil_foc_tool/README.md) 和 [USB 协议](../devil_foc_tool/PROTOCOL.md)。
 软件支持双实例，不等于当前板有两个电机接口。上电默认 STOPPED，不自动校准、对齐或启动。
