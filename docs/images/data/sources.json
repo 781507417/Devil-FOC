@@ -1,0 +1,35 @@
+[
+  {
+    "file": "position.csv",
+    "source": "fw19_position_plus_035_final_profile.json",
+    "source_sha256": "3571570e2ce179e9399f026c54a766ee465843d0e87b0e21a663f94286fffd4f",
+    "rows": 2080,
+    "info": {
+      "proto": 1,
+      "motors": 1,
+      "fw": "1.9.0"
+    }
+  },
+  {
+    "file": "speed.csv",
+    "source": "fw19_speed_plus_3_final_profile.json",
+    "source_sha256": "b902682da3f0df55d35bad8778a55987fdb682af293acd07d66726da50232667",
+    "rows": 2084,
+    "info": {
+      "proto": 1,
+      "motors": 1,
+      "fw": "1.9.0"
+    }
+  },
+  {
+    "file": "damping.csv",
+    "source": "fw19_damping_from_speed.json",
+    "source_sha256": "7c4f82d551688e70327579164afa5a7bbf503b4f669f3019f609b136ba000037",
+    "rows": 1215,
+    "info": {
+      "proto": 1,
+      "motors": 1,
+      "fw": "1.9.0"
+    }
+  }
+]
